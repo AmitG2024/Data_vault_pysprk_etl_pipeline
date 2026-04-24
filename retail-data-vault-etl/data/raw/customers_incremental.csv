@@ -1,0 +1,3 @@
+customer_id,name,email,address,created_date
+6,Eve Davis,eve@example.com,303 Cedar St,2023-02-01
+7,Frank Miller,frank@example.com,404 Birch St,2023-02-02

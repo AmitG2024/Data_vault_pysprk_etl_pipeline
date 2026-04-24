@@ -1,0 +1,6 @@
+product_id,name,category,price,created_date
+1,Laptop,Electronics,1000.00,2023-01-01
+2,Mouse,Electronics,20.00,2023-01-02
+3,Book,Books,15.00,2023-01-03
+4,Chair,Furniture,150.00,2023-01-04
+5,Pen,Stationery,2.00,2023-01-05
